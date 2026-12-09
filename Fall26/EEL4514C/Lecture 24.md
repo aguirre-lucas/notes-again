@@ -1,0 +1,36 @@
+# Agenda
+1.  Sampling (Analog to Digital)
+# Sampling
+- Why would we want to use digital for information that is naturally analog? Voice, music, video are all naturally analog.
+	- Power efficiency
+	- Immunity to channel distortion
+	- Send "more" information
+	- Transmitter is information "agnostic"
+	- Understand limits of digital communications
+	- Have error correction and detection
+	- Storage of information
+	- Digital signal processor (DSP) is more powerful, smaller, and power efficient
+	- No component variation between different PHY
+- An analog signal can be represented by its *samples*, which are values of the signal that are taken at regular intervals
+- We need to understand the implication of the rate at which signals are sampled and our ability to reconstruct those signals
+- Absolutely Band-Limited Signal
+	- A signal g(t) is absolutely band-limited if there exists $o \lt B \lt \infty$ , such that $$G(f) = \mathcal{F}\{ g(t)\} = 0 \text{ for } |f| \gt B $$
+	- ![[Pasted image 20261208222515.png]]
+- Absolutely Time-Limited Signal
+	- A signal g(t) is absolutely band-limited if there exists $[\frac{-t}{2}, \frac{t}{2}]$ , such that $$g(t) = 0 \text{ for } |t| \gt \frac{t}{2} $$
+	- ![[Pasted image 20261208222525.png]]
+- If our signal is band-limited, can it also be time-limited simultaneously? 
+	- For a square wave, it's not possible since it's a sinc() in the freq/time domain depending on where the square wave lives. 
+- **Theorem: A signal that is band-limited cannot be time-limited, and vice versa.** 
+- If a signal is band-unlimited, can it be time-unlimited?
+	- For say, a pulse train, it's both unlimited in frequency and time, so yes!
+- Consider a band-limited signal with bandwidth $B$ that is sampled every $T_s$ seconds.  
+	- ![[Pasted image 20261208222919.png]]
+- Definition (Sampling Interval, $T_s$): The time between consecutive samples, denoted by $T_s$ and usually measured in seconds/sample. 
+- Definition (Sampling Rate/Frequency $f_s$): It is the number of samples per unit time,  samples/second, which is $1/T_s$.
+- How can we analyze a sampled signal? 
+	- The fourier transform requires a continuous signal for an integral of that signal. So, we have to define something to know what the signal looks like in the frequency domain
+- Impulse Sampling
+	- Let's use our analog signal exist, and multiply it by a pulse train $\delta(t - nT_s)$ in order to sample the analog signal at $1/T_s$, where $\delta_{T_s}(t) = \sum_n\delta(t - nT_s)$
+	- ![[Pasted image 20261208223506.png]]
+	- Now, this is our sampled signal $\bar{g}(t) = g(t)\delta_{T_s}(t) = \sum_ng(nT_s)\delta(t-nT_s)$
