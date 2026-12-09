@@ -174,9 +174,23 @@
               "icon": "lucide-file",
               "title": "Lecture 26"
             }
+          },
+          {
+            "id": "fcfe407b6b1128e8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Fall26/EEL4514C/Lecture 27.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lecture 27"
+            }
           }
         ],
-        "currentTab": 11
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -235,7 +249,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "b784328128f1ebd1",
@@ -327,21 +342,23 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "e416f0d566330b34",
+  "active": "fcfe407b6b1128e8",
   "lastOpenFiles": [
-    "Fall26/EEL4514C/Lecture 25.md",
+    "Pasted image 20261209153721.png",
+    "Pasted image 20261209153149.png",
+    "Pasted image 20261209153038.png",
+    "Pasted image 20261209150352.png",
+    "Pasted image 20261209150322.png",
+    "Pasted image 20261209144803.png",
+    "Pasted image 20261209143140.png",
+    "Pasted image 20261209142812.png",
     "Fall26/EEL4514C/Lecture 26.md",
+    "Fall26/EEL4514C/Lecture 27.md",
+    "Fall26/Images/Pasted image 20261209131033.png",
+    "Fall26/Images/Pasted image 20261209130506.png",
+    "Fall26/Images/Pasted image 20261209130127.png",
+    "Fall26/EEL4514C/Lecture 25.md",
     "Untitled",
-    "Pasted image 20261209003634.png",
-    "Fall26/Images/Pasted image 20261209003322.png",
-    "Fall26/Images/Pasted image 20261209000526.png",
-    "Fall26/Images/Pasted image 20261209000322.png",
-    "Fall26/Images/Pasted image 20261209000243.png",
-    "Fall26/Images/Pasted image 20261208235944.png",
-    "Fall26/Images/Pasted image 20261208225405.png",
-    "Fall26/Images/Pasted image 20261208225228.png",
-    "Fall26/Images/Pasted image 20261208225131.png",
-    "Fall26/Images/Pasted image 20261208225105.png",
     "Fall26/EEL4514C/Lecture 24.md",
     "Fall26/EEL4514C/Untitled.md",
     "Fall26/EEL4514C/Lecture 23.md",
@@ -365,8 +382,6 @@
     "Fall26/EEL4514C/Lecture 6.md",
     "Fall26/EEL4514C/Lecture 5.md",
     "Fall26/EEL4514C/Lecture 4.md",
-    "Fall26/EEL4514C/Lecture 3.md",
-    "Fall26/EEL4514C/Lecture 2.md",
     "Fall26/Images",
     "Fall26/EEE5502/images",
     "Fall26/EEE5502",
