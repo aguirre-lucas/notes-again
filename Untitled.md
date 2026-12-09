@@ -1,0 +1,5 @@
+To find the instantaneous frequency error, we have to find $\Delta\omega(t) = \frac{d\theta_i}{dt}$ $$\begin{align} \Delta\omega(t) &= (\omega_0 - \omega_c)\cdot e^{-AKt}-AK\phi_0\cdot e^{-AKt} \\ &= (\omega_0 - \omega_c - AK\phi_o)e^{-AKt} \end{align}$$
+And if we plug in $\omega_c = 5000$ and $A = K = 1$ That gives: $$\Delta\omega(t) = (5000-\phi_0)\cdot e^{-t}$$
+For a frequency of 5000 rad/s, the phase shift at most is $\pi$, which is 3.14, a 0.06% change compared to the 5000 rad/s. So we can drop it
+
+Solving for time, we get $$t = \ln(5000 / \Delta\omega)$$ Which for a frequency error of 10 rad/s, is about 6.21s, 1 rad/s is 8.52s, and 0.1 rad/s is 10.82s. Each 10x drop in error costs another 2.3s because the decay is exponential with time constant 1/AK = 1s. Also, assuming $\sin(\theta_i) \approx \theta_i$ doesn't work here well since our phase error is 5000 rad, which isn't small. 

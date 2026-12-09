@@ -13,11 +13,39 @@
 		1. Squaring Loop
 		2. Costas Loop
 - Squaring Loop
-	- ![[Pasted image 20261110153110.png]]This allows for incoherent demodulation by creating the carrier!
+	- ![[Pasted image 20261110153110.png]]This allows for incoherent demodulation by creating the carrier! We pass v2 through a limiter (sgn())
 - Costas Loop (simpler)
-	- It's similar to QAM having I/QSo now our $v_3(t)$ will look like![[Pasted image 20261110160104.png]]
+	- It's similar to QAM having I/Q So now our $v_3(t)$ will look like![[Pasted image 20261110160104.png]]
 		- So now we've regenerated the carrier![[Pasted image 20261110160049.png]]
 # Superheterodyne Receiver
-- Problem: Need bandpass filters around desired signal, but it is hard to build tunable filters that are very selective (high Q)
+- Problem: Need bandpass filters around desired signal, but it is hard to build tune-able filters that are very selective (high Q)
 	- So, moving a filter in a frequency band is pretty simple, using a complex exponential. So, building a high Q filter on a certain frequency band and move it in the frequency domain to have a high quality filter across all the frequency bands we want. 
 - Superheterodyne uses a fixed, high Q bandpass filter at an intermediate frequency (IF). 
+- Standard IFs 
+	- AM: 455 kHz
+	- FM: 10.7 MHz
+	- TV: 38 MHz
+	- so we can design bandpass filters for these specific IFs
+- Incoming signal is mixed with a carrier using an adjustable local oscillator frequency: $f_{LO}$
+	- In: $\omega_c$
+	- Out: $\omega_{IF}$
+- Basically we multiply our signal by a local carrier generated using the $f_{LO}$
+- $s(t) = Ag(t)\cos(\omega_c t + \theta)$
+- $s(t)\cos(\omega_{lo}t) = \space ?$
+- ![[Pasted image 20261208145837.png]]
+	- Is there any problems with this approach? 
+- Let's consider a simple example
+- ![[Pasted image 20261208151002.png]]
+- If we were to implement this on all channels on the same frequency band, we'll shift everything that lies on that band, creating issues with collision, or contamination, on the frequency band! The special case in blue maps directly back on to $\omega_{IF}$. So in order to fix this we need a tune-able bandpass filter around $\omega_c$. This filter doesn't have to be high Q
+	- ![[Pasted image 20261208154528.png]]
+- It's much easier to filter out the image station than adjust channels. Need a low Q, tune-able bandpass filter
+- ![[Pasted image 20261208154734.png]]
+- Some applications
+	- FM Broadcast Radio
+	- ![[Pasted image 20261208154951.png]]Useful for lab 9, and also comes back from lab 3 with the digital HD radio stuff
+	- ![[Pasted image 20261208155016.png]]OFDM allows for these digital signals to be sent
+- US Advanced Mobile Phone System (AMPS)
+	- 1G mobile phone system, all analog. Read slides for more info on both of these
+	- Used frequency-division duplexing :0 (FDD)
+	- ![[Pasted image 20261208155344.png]]
+	- Pretty cool. 
