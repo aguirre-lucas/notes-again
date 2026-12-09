@@ -249,8 +249,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "b784328128f1ebd1",
@@ -342,16 +341,16 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "fcfe407b6b1128e8",
+  "active": "e416f0d566330b34",
   "lastOpenFiles": [
-    "Pasted image 20261209153721.png",
-    "Pasted image 20261209153149.png",
-    "Pasted image 20261209153038.png",
-    "Pasted image 20261209150352.png",
-    "Pasted image 20261209150322.png",
-    "Pasted image 20261209144803.png",
-    "Pasted image 20261209143140.png",
-    "Pasted image 20261209142812.png",
+    "Fall26/Images/Pasted image 20261209153721.png",
+    "Fall26/Images/Pasted image 20261209153149.png",
+    "Fall26/Images/Pasted image 20261209153038.png",
+    "Fall26/Images/Pasted image 20261209150352.png",
+    "Fall26/Images/Pasted image 20261209150322.png",
+    "Fall26/Images/Pasted image 20261209144803.png",
+    "Fall26/Images/Pasted image 20261209143140.png",
+    "Fall26/Images/Pasted image 20261209142812.png",
     "Fall26/EEL4514C/Lecture 26.md",
     "Fall26/EEL4514C/Lecture 27.md",
     "Fall26/Images/Pasted image 20261209131033.png",
