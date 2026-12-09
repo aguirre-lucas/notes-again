@@ -123,14 +123,13 @@
             "id": "200d2531672eb0c1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "Fall26/EEL4514C/Lecture 23.md",
-                "mode": "source",
-                "source": false
+                "file": "Untitled.base",
+                "viewName": "View"
               },
-              "icon": "lucide-file",
-              "title": "Lecture 23"
+              "icon": "lucide-table",
+              "title": "Untitled"
             }
           }
         ],
@@ -193,8 +192,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "b784328128f1ebd1",
@@ -288,6 +286,9 @@
   },
   "active": "200d2531672eb0c1",
   "lastOpenFiles": [
+    "Untitled.md",
+    "Untitled.base",
+    "Fall26/EEL4514C/Lecture 23.md",
     "Pasted image 20261208155344.png",
     "Pasted image 20261208155016.png",
     "Pasted image 20261208154951.png",
@@ -296,15 +297,12 @@
     "Pasted image 20261208151002.png",
     "Pasted image 20261208145837.png",
     "Fall26/EEL4514C/Lecture 20.md",
-    "Fall26/EEL4514C/Lecture 23.md",
     "Fall26/EEL4514C/Lecture 21.md",
     "Fall26/EEL4514C/Lecture 22.md",
     "Fall26/EEL4514C/Lecture 19.md",
     "Fall26/Images/Pasted image 20261110160104.png",
     "Fall26/Images/Pasted image 20261110160049.png",
     "Fall26/Images/Pasted image 20261110155614.png",
-    "Fall26/Images/Pasted image 20261110155523.png",
-    "Untitled.md",
     "Fall26/EEL4514C/Lecture 18.md",
     "Fall26/EEL4514C/Lecture 17.md",
     "Fall26/EEL4514C/Lecture 12.md",
@@ -324,7 +322,6 @@
     "Fall26/EEL4514C/Lecture 2.md",
     "Fall26/EEL4514C/Lecture 1.md",
     "Fall25/EEL4720/Final Exam Locking In.md",
-    "Untitled.base",
     "Fall26/Images",
     "Fall26/EEE5502/images",
     "Fall26/EEE5502",
