@@ -8,203 +8,63 @@
         "type": "tabs",
         "children": [
           {
-            "id": "0c52e448e9007610",
+            "id": "76a825f41a13fab5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fall26/EEL4514C/Lecture 1.md",
+                "file": "Fall26/EEL4514C/Lecture 32.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lecture 1"
+              "title": "Lecture 32"
             }
           },
           {
-            "id": "5df1da5fa91d666c",
+            "id": "ef83c9c01c832d12",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fall26/EEL4514C/Lecture 11.md",
+                "file": "Fall26/EEL4514C/Lecture 34.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lecture 11"
+              "title": "Lecture 34"
             }
           },
           {
-            "id": "7e655eb5457e3093",
+            "id": "e39fa3422fc5486d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fall26/EEL4514C/Lecture 11.md",
+                "file": "Fall26/EEL4514C/Lecture 35.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lecture 11"
+              "title": "Lecture 35"
             }
           },
           {
-            "id": "732de4bd0c4d4947",
+            "id": "8851439b563ceaad",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fall26/EEL4514C/Lecture 14.md",
+                "file": "Fall26/EEL4514C/Lecture 34.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lecture 14"
-            }
-          },
-          {
-            "id": "cfbcf22524cf12a1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall26/EEL4514C/Lecture 17.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lecture 17"
-            }
-          },
-          {
-            "id": "2c6331c2fca1837d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall26/EEL4514C/Lecture 18.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lecture 18"
-            }
-          },
-          {
-            "id": "5d6ef5bddd610670",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall26/EEL4514C/Lecture 19.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lecture 19"
-            }
-          },
-          {
-            "id": "f7fdf258a6c208ec",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall26/EEL4514C/Lecture 20.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lecture 20"
-            }
-          },
-          {
-            "id": "200d2531672eb0c1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall26/EEL4514C/Lecture 23.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lecture 23"
-            }
-          },
-          {
-            "id": "f9a00f13181b2f7d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall26/EEL4514C/Lecture 24.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lecture 24"
-            }
-          },
-          {
-            "id": "4611ef5c1eb23727",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall26/EEL4514C/Lecture 25.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lecture 25"
-            }
-          },
-          {
-            "id": "e43a41bb6bb03152",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall26/EEL4514C/Lecture 26.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lecture 26"
-            }
-          },
-          {
-            "id": "fcfe407b6b1128e8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall26/EEL4514C/Lecture 29.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lecture 29"
-            }
-          },
-          {
-            "id": "e8853a3a6e9ad70e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall26/EEL4514C/Lecture 30.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lecture 30"
+              "title": "Lecture 34"
             }
           }
         ],
-        "currentTab": 13
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -263,8 +123,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "b784328128f1ebd1",
@@ -280,7 +139,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Spring26/EEL4930 - SoC/Notes.md",
+                "file": "Lecture 29.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -290,7 +149,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Notes"
+              "title": "Backlinks"
             }
           },
           {
@@ -337,8 +196,7 @@
               "title": "Outline of Notes"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -356,46 +214,46 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "e8853a3a6e9ad70e",
+  "active": "8851439b563ceaad",
   "lastOpenFiles": [
-    "Fall26/Images/Pasted image 20261210155241.png",
-    "Fall26/EEL4514C/Lecture 26.md",
-    "Fall26/EEL4514C/Lecture 27.md",
-    "Fall26/EEL4514C/Lecture 28.md",
+    "Fall26/EEL4514C/Lecture 36.md",
+    "Fall26/EEL4514C/Lecture 35.md",
+    "Fall26/EEL4514C/Lecture 34.md",
+    "Fall26/EEL4514C/Lecture 32.md",
     "Fall26/EEL4514C/Lecture 30.md",
-    "Fall26/Images/Pasted image 20261210151301.png",
-    "Fall26/Images/Pasted image 20261210151248.png",
-    "Fall26/Images/Pasted image 20261210151052.png",
-    "Fall26/Images/Pasted image 20261210145149.png",
-    "Fall26/Images/Pasted image 20261210145103.png",
-    "Fall26/Images/Pasted image 20261210145025.png",
-    "Fall26/Images/Pasted image 20261210144741.png",
-    "Fall26/Images/Pasted image 20261210144658.png",
-    "Fall26/Images/Pasted image 20261210143526.png",
-    "Fall26/Images/Pasted image 20261210143444.png",
-    "Fall26/EEL4514C/Lecture 29.md",
-    "Fall26/EEL4514C/Lecture 25.md",
-    "Untitled",
-    "Fall26/EEL4514C/Lecture 24.md",
-    "Fall26/EEL4514C/Untitled.md",
+    "Fall26/EEL4514C/Lecture 33.md",
     "Fall26/EEL4514C/Lecture 23.md",
-    "Fall26/EEL4514C/Lecture 22.md",
+    "Fall26/EEL4514C/Lecture 24.md",
+    "Fall26/EEL4514C/Lecture 25.md",
+    "Fall26/EEL4514C/Lecture 26.md",
+    "Fall26/Images/Pasted image 20261211034636.png",
+    "Fall26/Images/Pasted image 20261211034512.png",
+    "Fall26/Images/Pasted image 20261211034247.png",
+    "Fall26/Images/Pasted image 20261211034037.png",
+    "Fall26/Images/Pasted image 20261211034001.png",
+    "Fall26/Images/Pasted image 20261211033640.png",
+    "Fall26/Images/Pasted image 20261211033513.png",
+    "Fall26/Images/Pasted image 20261211031951.png",
+    "Fall26/Images/Pasted image 20261211031824.png",
+    "Untitled",
+    "Fall26/Images/Pasted image 20261211025719.png",
+    "Fall25/EEE4714/Final Exam Notes.md",
+    "Fall25/Final Exam Notes.md",
+    "Fall25/EEL4720/Final Exam Locking In.md",
+    "Fall25/CIS4930/8-27 Class.md",
+    "Fall25/CIS4930/0x03 Notes.md",
+    "Fall25/CIS4930/0x0 Notes.md",
+    "Fall25/COP4600/Module 5.md",
+    "Fall25/COP4600/Module 4.md",
+    "Fall25/EEE4714/Intro to HW Sec and Trust.md",
+    "Fall25/EEE4714/Intro to Cryptography.md",
+    "Fall25/aprog/M2 Notes + Topic List.md",
+    "Fall26/EEE5502/Lecture 2.md",
+    "Fall26/EEE5502/Chapter 1.md",
+    "Fall26/EEL4514C/Lecture 1.md",
+    "Fall26/EEL4514C/Lecture 31.md",
+    "Fall26/EEL4514C/Lecture 29.md",
     "Untitled.base",
-    "Fall26/EEL4514C/Lecture 20.md",
-    "Fall26/EEL4514C/Lecture 21.md",
-    "Fall26/EEL4514C/Lecture 19.md",
-    "Fall26/EEL4514C/Lecture 18.md",
-    "Fall26/EEL4514C/Lecture 17.md",
-    "Fall26/EEL4514C/Lecture 12.md",
-    "Fall26/EEL4514C/Lecture 13.md",
-    "Fall26/EEL4514C/Lecture 15.md",
-    "Fall26/EEL4514C/Lecture 14.md",
-    "Fall26/EEL4514C/Lecture 8.md",
-    "Fall26/EEL4514C/Lecture 11.md",
-    "Fall26/EEL4514C/Lecture 16.md",
-    "Fall26/EEL4514C/Lecture 10.md",
-    "Fall26/EEL4514C/Lecture 9.md",
-    "Fall26/EEL4514C/Lecture 7.md",
     "Fall26/Images",
     "Fall26/EEE5502/images",
     "Fall26/EEE5502",

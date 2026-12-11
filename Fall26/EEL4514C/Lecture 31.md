@@ -1,0 +1,43 @@
+# Agenda
+1. Line Coding (PSD)
+2. Detecting Digital Signals in Noise
+# Line Coding (PSD)
+- $R_x(\tau) = \sum_n C_n\delta(t-\tau b)$ where $C_n = \frac{1}{nT_b} R_n$, where again $R_n = \lim\limits_{N \rightarrow \infty} \frac{1}{N} \sum_{k = - N/2 + 1} ^ { N / 2 } a_k a_{k+n}$
+- So, $R_X(\tau) = \frac{1}{T_b} \sum_n R_n\delta(\tau - nT_b)$
+- let $k = m=n, \lim\limits_{n \rightarrow \infty}\frac{1}{N}\sum_k a_{k+n}a_k = R_n$, so $R_n$ is an even function of n, so $R_n$ only depends on statistical characteristics of $a_k$. 
+- $S_x(t) = \mathcal{F}\{ R_x(\tau) \}$ ![[Pasted image 20261210203856.png]]
+- How to compute $R_n$? Let's use the statistical characteristics of $R_n$
+- Apply statistical model for information message $u_k$, which is our transmitted signal. 
+	- $u_k \sim i.i.d$
+		- independent, identically distributed
+	- $p(u_k = 0) = p(u_k = 1) = 1/2$, which is a Bernoulli distribution, and assume the system is ergodic due to iid
+	- $u_k, u_l$ are statistically independent if $k \ne l$
+	- Let's map from $u_k$ to $a_k$. This is a deterministic mapping. 
+- e.g. bipolar nrz
+	- $u_k = 1$, square wave with A=1, duration $T_b$
+	- $u_k = 0$, square wave with A=-1, duration $T_b$
+	- $u_k = 1 \rightarrow a_k = 1$ send $Ap(t)$
+	- $u_k = 0 \rightarrow a_k = -1$, send $-Ap(t)$
+- Now, we compute the autocorrelation function of $a_k$ 
+	- $p(a_k = 1) = p(a_k = -1) = 1/2$
+	- $\mathbb{E}[a_k] = 1 \cdot p(a_k = 1) + (-1) \cdot p(a_k = -1) = 0$
+	- $\mathbb{E}^2 = 1^2 p(a_k = 1) + (-1)^2p(a_k = -1) = 1$ 
+	- $\mathbb{E}[a_k \cdot a_l] = \mathbb{E}[a_k] \cdot \mathbb{E}[a_l] = 0$ if $k \ne l$
+	- For n=0, $R_0 = 1$ (trust the math)![[Pasted image 20261210204832.png]]
+	- For $n \ne 0$ $R_n = 0$ (property defined) for $a_k$ and $a_l$)
+	- ![[Pasted image 20261210204927.png]]
+	- $R_n = \begin{cases} 1, \qquad n=0 \\ 0, \qquad else \end{cases}$ 
+	- $S_x(f) = \frac{1}{T_b} \sum_n R_n e^{-j2\pi f n T_b} = \frac{1}{T_b}$ because $R_n = 1$ for only n=0
+	- Therefore $S_\gamma(f) = |P(f)|^2 \cdot S_x(f) = |P(f)|^2 \cdot \frac{1}{T_b}$    
+	- $|P(f)|^2 = |AT_b sinc(\pi f T_b) |^2$ multiply it by $\frac{1}{T_b}$ we get  $A^2T_b sinc^2(\pi f T_b)$ 
+	- So it'll look almost like a $sinc^2$ the $\frac{n}{T_b}$ zero crossing points![[Pasted image 20261210205444.png]]
+		- So, this is the PSD of the bipolar NRZ code (phew)
+- Now, let's consider the PSD of the unipolar NRZ (on-off keying, OOK)
+	- Do the mapping again with the same square waveform (not writing it this time)
+	- ![[Pasted image 20261210205650.png]]
+	- ![[Pasted image 20261210205946.png]]
+	- ![[Pasted image 20261210210308.png]]
+	- ![[Pasted image 20261210210351.png]]
+		- Comparing this to the bipolar PSD, the only difference is the additional delta at 0, which is the DC component! it has value $A^2/4$ 
+- e.g. unipolar RZ (again not typing it)
+	- goes over it next lecture

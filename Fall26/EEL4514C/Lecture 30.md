@@ -37,4 +37,8 @@
 		- So how do we compute this? How do we compute the PSD of x(t), aka the impulse train. 
 	- $R_x(\tau) \leftrightarrow S_x(t)$ where $R_x(\tau) = \lim\limits_{T \rightarrow \infty} \frac{1}{T} \int_{-T/2}^{T/2} x(t)x(t-\tau)dt$ (autocorrelation)
 	- ![[Pasted image 20261210155241.png]]
+		- This is the easy case, but what if tau is multiples of Tb
+	- ![[Pasted image 20261210192803.png]]
+		- what's $\delta^2(t)??$ ji says to just accept it and that it looks like a sampling property and both are sampled at t so just accept it since it's in an integral. so the integral gives back a single delta function
+		- The output is a sum of $\delta(t)$ functions. $R_x(\tau) = \sum_n C_n\delta(t-\tau b)$ where $C_n = \frac{1}{nT_b} R_n$, where again $R_n = \lim\limits_{n \rightarrow \infty} \frac{1}{N} \sum_{k = - N/2 + 1} ^ { N / 2 } a_k a_{k+n}$  ![[Pasted image 20261210193131.png]]
 	- 

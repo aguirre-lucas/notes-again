@@ -1,0 +1,40 @@
+# Agenda
+1. Detection in AWGN Channel
+# Detection in AWGN Channel
+- $r = <s_i(t), f(t)> + <n(t), f(t)> = S_i + N$, where N is a gaussian rv
+	- ![[Pasted image 20261211022139.png]]
+		- So the expected value of N will be 0 
+- ![[Pasted image 20261211022438.png]]
+	- assuming f(t) is real, if $||f(t)||^2 = 1$, then the variance of N is $\mu_0 / 2$
+- So we know $N \sim$ Gaussian($0, \mu_0/2$). $r = S_i + N$, let $S_i$ be a constant, $r|S_i \sim \text{ Gaussian}(S_i, \mu_0/2)$ 
+	- So let's actually apply this with a real case
+- e.g. Bipolar NRZ with square pulses
+	- either A for T or -A for T when 1 or 0 respectively.
+	- $S_0(t) = -S_1(t)$, Antipodal. helps with statistics stuff to do the inner product shenanigans
+	- Use either $S_0(t)$ or $S_1(t)$ as a basis function to project on to. Let $f(t) = S_0(t) / ||S_0(t)||$ 
+		- $||S_0(t)||^2 = \int_0^TA^2dt = A^2T$, by symmetry $||S_1(t)||^2 =  A^2T$ 
+		- so $||S_0(t)|| = A\sqrt(T)$, and $f(t) = \begin{cases} 1/\sqrt{T} \qquad 0 \le t \le T \\ 0, \qquad else \end{cases}$
+		- ![[Pasted image 20261211023147.png]]
+		- So $S_0(t) = A\sqrt{T}f(t)$ and $S_1(t) = -A\sqrt{T}f(t)$
+		- So now we find $S_i$ to get the gaussian distribution
+			- ![[Pasted image 20261211023626.png]]
+			- So $S_0 = \sqrt{E}$  and $S_1 = -\sqrt{E}$
+		- Given $S_0(t)$ sent, $r \sim \text{ Gaussian}(\sqrt{E}, N_0/2)$, and if $S_1(t)$ sent $ $r \sim \text{ Gaussian}(-\sqrt{E}, N_0/2)$
+		- ![[Pasted image 20261211023802.png]]
+		- So how do we determine which was sent? We use the maximum likelihood detection 
+- e.g. Binary phase-shift keying (BPSK)
+	- a lot of math. $P_T(t)$ is the pulse shaping filter
+	- ![[Pasted image 20261211024253.png]]
+	- ![[Pasted image 20261211024652.png]]
+		- this assumption works because $f_c$ is usually within the MHz range, making all the periods cancel out and the last one be close to zero. So truly $\approx E$
+	- ![[Pasted image 20261211024746.png]]
+	- So we get the exact same distribution as before, either with BPSK or bipolar NRZ, as long as it's antipodal, $S_0(t)$ and $S_1(t)$ will always be these values. 
+- How do we optimally make a decision about what was sent from r?
+	- Optimally meaning we minimize the probability of error, or maximize $P_r(S_i \text{ sent } | r)$
+- Optimal Baysian Detection 
+	- Maximum A Posterior Rule (MAP)
+		- This minimizes the error probability, $\text{min}(P_r(\hat{S_i} \ne S_i | r))$ 
+		- $\hat{i} = \text{arg max}(P_r(\hat{S_i}\text{ sent } | r))$ where the probability being found is A Posterior probability (APP)
+			- **arg max** returns the _input_ that makes a function as large as possible, not the largest value itself.
+		- ![[Pasted image 20261211025719.png]]
+		- yea these stats shits make no sense, i might be fucked next semester
